@@ -1,6 +1,7 @@
 Welcome to the bloczki wiki!
 
 # Założenia projektowe
+* Python: 3+
 * GUI: PyQt5
 
 
